@@ -1,4 +1,3 @@
-
 # BEGIN WordPress
 # The directives (lines) between "BEGIN WordPress" and "END WordPress" are
 # dynamically generated, and should only be modified via WordPress filters.
@@ -24,8 +23,11 @@ RewriteRule . /index.php [L]
     Header set Pragma "no-cache" env=logged_in
     Header set Expires 0 env=logged_in
 </IfModule>
-
-<IfModule LiteSpeed> 
+<IfModule LiteSpeed>
     CacheDisable public /
     CacheDisable private /
-</IfModule> 
+</IfModule>
+
+<Files "debug.log">
+    Require all denied
+</Files>
