@@ -14,16 +14,20 @@ Get-ChildItem -Recurse -Include "*.php", "*.scss", "*.json" | ForEach-Object {
 	Write-Host "Updated file: $( $_.FullName )" -ForegroundColor Green
 }
 
+# Ensure we are in the theme directory (this script can be called from another script)
+Set-Location -Path $PSScriptRoot
+
 # Install dependencies
 pnpm install
 composer install
 composer dump-autoload -o
 
-# Rename the directory
+# Navigate to wp-content/themes directory
 cd ..
+
+# Rename the directory
 $oldDir = "client-theme"
 $newDir = $kebabCaseName
-
 if (Test-Path $oldDir) {
 	try {
 		Rename-Item -Path $oldDir -NewName $newDir
