@@ -5,6 +5,7 @@ class ThemeStyle {
 
     public function __construct() {
         add_filter('comet_canvas_default_icon_prefix', function() { return 'fa-solid'; });
+        // add_filter('comet_canvas_footer_copyright_start_year', function() { return 2026; });
         add_filter('comet_canvas_component_defaults', [$this, 'set_component_defaults']);
         add_filter('comet_canvas_theme_colour_pairs_maybe', [$this, 'set_theme_colour_pairs']);
         add_filter('comet_blocks_colour_pair_overrides', [$this, 'customise_colour_pairs_for_some_blocks']);
