@@ -4,7 +4,7 @@
 	"type": "project",
 	"autoload": {
 		"psr-4": {
-			"Doubleedesign\\ClientTheme\\": "src/"
+			"Doubleedesign\\ClientName\\": "src/"
 		}
 	},
 	"authors": [
