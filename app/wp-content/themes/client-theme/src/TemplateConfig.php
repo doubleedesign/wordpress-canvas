@@ -21,5 +21,10 @@ class TemplateConfig {
         add_filter('comet_canvas_single_post_image_aspect_ratio', function() { return 'cinemascope'; });
         add_filter('comet_canvas_single_post_featured_image_caption', '__return_false');
         add_filter('comet_canvas_show_avatar_in_author_bio', '__return_true');
+
+        // Related/latest/child/etc content blocks
+        // add_filter('comet_blocks_related_content_card_list_card_as_link', '__return_true');
+        // add_filter('comet_blocks_related_content_max_per_row', function() { return 4; });
+        // add_filter('comet_blocks_related_content_card_list_behaviour_when_fewer_than_max', function() { return 'expand'; });
     }
 }
