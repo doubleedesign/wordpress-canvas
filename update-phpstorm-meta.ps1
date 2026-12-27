@@ -1,5 +1,5 @@
 $prefixes = @("doublee_", "comet_")
-$dirRoots = @(".\app\wp-content\plugins", ".\app\wp-content\themes")
+$dirRoots = @(".\app\wp-content\mu-plugins", ".\app\wp-content\themes")
 $dirPattern = @("doublee-*", "comet-*")
 $metaOutputPath = ".\.phpstorm.meta.php"
 
