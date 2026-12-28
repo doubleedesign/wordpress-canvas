@@ -24,7 +24,15 @@ class TemplateConfig {
 
         // Related/latest/child/etc content blocks
         // add_filter('comet_blocks_related_content_card_list_card_as_link', '__return_true');
-        // add_filter('comet_blocks_related_content_max_per_row', function() { return 4; });
+        // add_filter('comet_blocks_related_content_default_max_per_row', function() { return 4; });
         // add_filter('comet_blocks_related_content_card_list_behaviour_when_fewer_than_max', function() { return 'expand'; });
+        //	    add_filter('comet_blocks_related_content_card_orientation', function() { return 'vertical'; });
+        //	    add_filter('comet_blocks_related_content_card_aspect_ratio', function($default, $orientation, $block_name) {
+        //		    if ($orientation === 'vertical') {
+        //			    return 'cinemascope';
+        //		    }
+        //
+        //		    return $default;
+        //	    }, 10, 3);
     }
 }
